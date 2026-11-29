@@ -4,8 +4,6 @@ Patch bundle for use with [Morphe](https://github.com/MorpheApp).
 
 ## About
 
-Still trying to figure this out.
-
 Exhaustive testing has not been done. Please report any issues.
 
 ### How to use these patches
