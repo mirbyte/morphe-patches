@@ -4,7 +4,7 @@ Patch bundle for use with [Morphe](https://github.com/MorpheApp).
 
 ## About
 
-Exhaustive testing has not been done. Please report any issues.
+LLM assisted development. Exhaustive testing has not been done. Please report any issues.
 
 ### How to use these patches
 
